@@ -1,0 +1,19 @@
+.project-container {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  color: #fff;
+}
+
+.upload-block {
+  margin-bottom: 2rem;
+}
+
+.experiment-list-block {
+  margin-bottom: 24px;
+}
+
+.experiment-list {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+}
